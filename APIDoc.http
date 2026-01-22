@@ -1,0 +1,51 @@
+# api call for create hospital
+POST http://127.0.0.1:8000/hospital/
+Content-Type: application/json
+
+{
+    "name": "METRO Scans and Hospital",
+    "location": "Nellikkunnu",
+    "department": "Radiology & Internal Medicine",
+    "doctor_incharge": "Dr. Abdul Aziz",
+    "total_beds": 180,
+    "available_beds": 22,
+    "contact_number": "04872433000",
+    "is_emergency": true
+}
+
+
+# api call for list all hospitals
+###
+GET http://127.0.0.1:8000/hospital/
+Accept: application/json
+
+
+# api for filter list hospitals
+###
+GET http://127.0.0.1:8000/hospital?available_beds_gt=10&department=Cardiology
+Accept: application/json
+
+
+
+# api call for retrieve hospital
+###
+GET http://127.0.0.1:8000/hospital/3/
+Accept: application/json
+
+
+
+# api call for update hospital
+###
+PUT http://127.0.0.1:8000/hospital/3/
+Content-Type: application/json
+
+{
+    "total_beds": 1600,
+    "available_beds": 200
+}
+
+
+# api call for delete hospital
+###
+DELETE http://127.0.0.1:8000/hospital/3/
+
